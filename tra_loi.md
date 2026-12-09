@@ -1,0 +1,1 @@
+Nếu Nam giao việc ngay, agent phải đoán bảng tính của chị Linh cần dòng nào, phần mới đặt ở đâu, có tính việc đã xong nhưng chưa giao hay không, và chị cần thông tin đó để làm gì. Nếu đoán sai, nguyên nhân thuộc Nguồn 2: yêu cầu thiếu thông tin, agent phải đoán; nếu không có cách đối chiếu kết quả với yêu cầu của chị, lỗi còn có thể lọt qua vì Nguồn 3.
